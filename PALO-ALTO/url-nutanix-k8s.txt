@@ -1,0 +1,8 @@
+*.cloudfront.net
+*.quay.io
+*.compute-1.amazonaws.com
+ntnx-portal.s3.amazonaws.com
+portal.nutanix.com
+release-api.nutanix.com
+*.cloudflare.net
+docker.io

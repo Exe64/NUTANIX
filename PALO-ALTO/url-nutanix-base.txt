@@ -1,0 +1,5 @@
+download.nutanix.com
+release-api.nutanix.com
+*.cloudfront.net
+nsc01.nutanix.net
+nsc02.nutanix.net

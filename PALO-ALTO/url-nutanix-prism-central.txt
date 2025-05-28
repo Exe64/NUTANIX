@@ -1,0 +1,3 @@
+objects.githubusercontent.com
+licensing-api.nutanix.com
+insights.nutanix.com

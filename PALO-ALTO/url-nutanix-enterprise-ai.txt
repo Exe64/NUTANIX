@@ -1,0 +1,6 @@
+huggingface.co
+hf.co
+api.ngc.nvidia.com
+nvcr.io
+hub.docker.com
+insights.nutanix.com

@@ -1,0 +1,12 @@
+*.nutanix.github.io
+https://464585393164.dkr.ecr.us-west-2.amazonaws.com
+https://api.ecr.us-west-2.amazonaws.com
+*.docker.io
+docker.io
+*.production.cloudflare.docker.com
+*.quay.io
+https://github.com
+*.cloudfront.net
+https://download.nutanix.com
+https://objects.githubusercontent.com/*
+production.cloudflare.docker.com

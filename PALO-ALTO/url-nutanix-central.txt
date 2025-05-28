@@ -1,0 +1,3 @@
+central.nutanix.com
+login.nutanix.com
+transport.central.nutanix.com
