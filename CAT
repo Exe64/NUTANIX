@@ -1,0 +1,13 @@
+cat > nutanix-tls.env <<'EOF' 
+export CENTRAL_FQDN="nc-3az.inetum.local " 
+export CENTRAL_IP_1="172.16.1.121" 
+export CENTRAL_IP_2="172.16.1.122" 
+export SP_FQDN="sp-3az.inetum.local" 
+export ORGANIZATION="Inetum SP" 
+export COUNTRY="FR" 
+export STATE="Ile-de-France" 
+export LOCALITY="Paris" 
+export ORG_UNIT="Infrastructure" 
+export OUTPUT_DIR="$HOME/nutanix-tls-$(date +%Y%m%d-%H%M%S)" 
+export CA_DIR="$HOME/pki/nutanix-ca" 
+EOF 
